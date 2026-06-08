@@ -1,0 +1,6 @@
+{
+  "name": "Custom Neon Sign Studio",
+  "description": "An interactive e-commerce platform for customizing and ordering LED neon signs, channel letters, and lightboxes with a live previewer, catalog search, and secure checkout.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
